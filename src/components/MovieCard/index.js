@@ -25,8 +25,3 @@ const MovieCard = props => {
 }
 
 export default MovieCard
-
-
-
-
-Enhancement-of-Movie-Database-App
