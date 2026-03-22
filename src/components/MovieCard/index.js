@@ -28,4 +28,5 @@ export default MovieCard
 
 
 
-git remote add origin https://github.com/lenkaraviteja-commits/Enhancement-of-Movie-Database-App.git
+
+Enhancement-of-Movie-Database-App
